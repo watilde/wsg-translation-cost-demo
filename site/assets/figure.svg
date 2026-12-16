@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img" font-family="system-ui, sans-serif" font-size="14">
+  <rect width="640" height="240" fill="#f6f7f9"/>
+  <g fill="#4a6fa5">
+    <rect x="160" y="40" width="440" height="40"/>
+    <rect x="160" y="100" width="150" height="40"/>
+    <rect x="160" y="160" width="70" height="40"/>
+  </g>
+  <g fill="#222">
+    <text x="20" y="65">JPEG (original)</text>
+    <text x="20" y="125">JPEG (optimized)</text>
+    <text x="20" y="185">AVIF</text>
+    <text x="590" y="65" text-anchor="end" fill="#fff">2.4 MB</text>
+    <text x="318" y="125">820 KB</text>
+    <text x="238" y="185">380 KB</text>
+  </g>
+</svg>

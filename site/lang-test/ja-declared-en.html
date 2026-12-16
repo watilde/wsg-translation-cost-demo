@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>静的サイトの画像を軽量化する</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+<main>
+<h1>静的サイトの画像を軽量化する</h1>
+<p class="lead">画像は多くの場合、Webページの中で最も大きな部分を占めます。このガイドでは、見た目の品質を落とさずに、静的サイトからより小さな画像を配信するためのシンプルな手順を紹介します。</p>
+
+<h2>画像の重さが重要な理由</h2>
+<p>ページが転送するすべてのバイトにはコストがあります。遅い回線ではダウンロードに時間がかかり、メガバイト単位で料金を払っている人のモバイルデータを消費し、ネットワーク、データセンター、端末でエネルギーを使います。最適化されていない写真1枚が、ページ上のHTML、CSS、JavaScriptをすべて合わせたより大きいことも珍しくないため、画像は大きな差を生みやすい場所です。</p>
+<p>画像の軽量化は圧縮だけの話ではありません。適切な形式を選び、画面ごとに適切なサイズを配信し、訪問者が見ない画像を読み込まないことも含まれます。</p>
+
+<figure>
+  <img src="../assets/figure.svg" width="640" height="240" alt="同じ写真を、最適化していないJPEG、最適化したJPEG、AVIFで保存したときのファイルサイズを比較した棒グラフ。">
+  <figcaption>説明用の例：同じ写真を3通りの方法で保存した場合。</figcaption>
+</figure>
+
+<h2>ステップ1：新しい画像形式を選ぶ</h2>
+<p>AVIFやWebPなどの新しい形式は、同じ見た目の品質でもJPEGやPNGよりかなり小さなファイルになることが一般的です。現在の主要なブラウザーはこれらに対応しています。古いブラウザー向けには、picture要素を使ってJPEGやPNGの代替を残しておきます。</p>
+<pre><code>&lt;picture&gt;
+  &lt;source srcset="photo.avif" type="image/avif"&gt;
+  &lt;source srcset="photo.webp" type="image/webp"&gt;
+  &lt;img src="photo.jpg" alt="A description of the photo" width="1200" height="800"&gt;
+&lt;/picture&gt;</code></pre>
+
+<h2>ステップ2：公開前に画像をリサイズする</h2>
+<p>スマートフォンのカメラで撮った写真は幅4000ピクセルになることが多いですが、1200ピクセルより広く表示されることはめったにありません。実際に表示される最大サイズに合わせて画像をリサイズし、狭い画面向けにはより小さなバージョンを用意します。そうすれば、ブラウザーが最適なファイルを選べます。</p>
+<pre><code>&lt;img src="photo-800.avif"
+     srcset="photo-400.avif 400w, photo-800.avif 800w, photo-1200.avif 1200w"
+     sizes="(max-width: 600px) 100vw, 800px"
+     alt="A description of the photo" width="800" height="533"&gt;</code></pre>
+
+<h2>ステップ3：変換を自動化する</h2>
+<p>これを手作業で行うのは面倒で、忘れがちです。デプロイの前に毎回実行される小さなスクリプトがあれば、フォルダー内のすべての画像を変換・リサイズできます。次の例では、コマンドラインの画像ツールを使って、元画像ごとに3つのサイズを作成します。</p>
+<pre><code>for f in src/images/*.jpg; do
+  name=$(basename "$f" .jpg)
+  for w in 400 800 1200; do
+    convert "$f" -resize "${w}x" "dist/images/${name}-${w}.avif"
+  done
+done</code></pre>
+<p>このスクリプトをビルドの一部として実行し、生成されたファイルはキャッシュ期間を長く設定できる場所に置きます。ファイルは一度生成されたあと、すべての訪問者に再利用されるので、変換のコストは一度しかかかりません。</p>
+
+<h2>ステップ4：必要なときだけ画像を読み込む</h2>
+<p>ページのずっと下にある画像は、すぐにダウンロードする必要はありません。loading属性を追加すれば、訪問者がその近くまでスクロールするまでブラウザーは読み込みを待ちます。ただし、ページ上部のメイン画像は遅延読み込みにしないでください。人が最初に目にする部分の表示が遅れてしまいます。</p>
+<pre><code>&lt;img src="chart.avif" loading="lazy" alt="A chart showing monthly visitors" width="800" height="400"&gt;</code></pre>
+
+<h2>結果を確認する</h2>
+<p>ブラウザーの開発者ツールを開き、ページを再読み込みして、ネットワークパネルで転送量の合計を確認します。各ステップの前後で数値を比べてください。一般的な記事ページでは、この4つのステップを合わせることで、転送される画像データを半分以上減らせることがあります。</p>
+<p>最後に、最も持続可能な画像とは、必要のない画像を載せないことだと覚えておいてください。画像を追加する前に、それが読者の理解に役立つかどうかを考えましょう。役立たないなら、載せないでおきましょう。</p>
+
+</main>
+</body>
+</html>

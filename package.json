@@ -1,0 +1,16 @@
+{
+  "name": "wsg-translation-cost-demo",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Measures the network cost of per-view machine translation compared with pre-localized pages.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "setup": "npx @puppeteer/browsers install chrome@stable --path ./.browsers"
+  },
+  "devDependencies": {
+    "@puppeteer/browsers": "^3.3.3",
+    "playwright": "^1.66.0"
+  }
+}

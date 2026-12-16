@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reducing image weight on a static site</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  
+</head>
+<body>
+<main>
+<h1>Reducing image weight on a static site</h1>
+<p class="lead">Images are often the largest part of a web page. This guide shows a simple workflow for serving smaller images from a static site without losing visual quality.</p>
+
+<h2>Why image weight matters</h2>
+<p>Every byte that a page transfers has a cost. It takes time to download on slow connections, it uses mobile data that some people pay for by the megabyte, and it consumes energy in networks, data centers, and devices. Images are usually the easiest place to make a large difference, because a single unoptimized photograph can be bigger than all of the HTML, CSS, and JavaScript on a page combined.</p>
+<p>Reducing image weight is not only about compression. It also means choosing the right format, serving the right size for each screen, and not loading images that the visitor never sees.</p>
+
+<figure>
+  <img src="../assets/figure.svg" width="640" height="240" alt="Bar chart comparing the size of the same photo as an unoptimized JPEG, an optimized JPEG, and an AVIF file.">
+  <figcaption>Illustrative example: the same photograph saved in three different ways.</figcaption>
+</figure>
+
+<h2>Step 1: Choose a modern format</h2>
+<p>Modern formats such as AVIF and WebP usually produce much smaller files than JPEG or PNG at the same visual quality. Most current browsers support them. Keep a JPEG or PNG fallback for older browsers by using the picture element.</p>
+<pre><code>&lt;picture&gt;
+  &lt;source srcset="photo.avif" type="image/avif"&gt;
+  &lt;source srcset="photo.webp" type="image/webp"&gt;
+  &lt;img src="photo.jpg" alt="A description of the photo" width="1200" height="800"&gt;
+&lt;/picture&gt;</code></pre>
+
+<h2>Step 2: Resize images before publishing</h2>
+<p>A photograph taken with a phone camera is often 4000 pixels wide, but it is rarely displayed wider than 1200 pixels. Resize images to the largest size they will actually be shown at, and provide smaller versions for narrow screens. The browser can then pick the most suitable file.</p>
+<pre><code>&lt;img src="photo-800.avif"
+     srcset="photo-400.avif 400w, photo-800.avif 800w, photo-1200.avif 1200w"
+     sizes="(max-width: 600px) 100vw, 800px"
+     alt="A description of the photo" width="800" height="533"&gt;</code></pre>
+
+<h2>Step 3: Automate the conversion</h2>
+<p>Doing this by hand is tedious and easy to forget. A small script that runs before each deployment can convert and resize every image in a folder. The following example uses a command line image tool to create three sizes of each source image.</p>
+<pre><code>for f in src/images/*.jpg; do
+  name=$(basename "$f" .jpg)
+  for w in 400 800 1200; do
+    convert "$f" -resize "${w}x" "dist/images/${name}-${w}.avif"
+  done
+done</code></pre>
+<p>Run the script as part of your build, and check the resulting files into a cache-friendly location with long cache lifetimes. Because the files are generated once and then reused by every visitor, the conversion cost is paid only once.</p>
+
+<h2>Step 4: Load images only when needed</h2>
+<p>Images that are far down the page do not need to be downloaded immediately. Add the loading attribute so that the browser waits until the visitor scrolls near them. Do not lazy-load the main image at the top of the page, because that would delay the part of the page that people see first.</p>
+<pre><code>&lt;img src="chart.avif" loading="lazy" alt="A chart showing monthly visitors" width="800" height="400"&gt;</code></pre>
+
+<h2>Checking the results</h2>
+<p>Open the developer tools in your browser, reload the page, and look at the total transfer size in the network panel. Compare the numbers before and after each step. On a typical article page, these four steps together can reduce the transferred image data by more than half.</p>
+<p>Finally, remember that the most sustainable image is the one you do not need. Before adding an image, ask whether it helps the reader understand the content. If it does not, leave it out.</p>
+
+</main>
+</body>
+</html>
