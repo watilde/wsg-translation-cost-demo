@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Translation cost demo</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+<h1>Translation cost demo</h1>
+<p>These pages support a measurement of the network cost of machine-translating a web page on every view, compared with serving a page that was localized in advance. The measurement scripts and results are in the <a href="https://github.com/watilde/wsg-translation-cost-demo">repository</a>.</p>
+<p>This is a personal experiment and is not affiliated with the W3C or the Sustainable Web Interest Group.</p>
+
+<h2>Pages</h2>
+<table>
+  <thead><tr><th>Page</th><th>Purpose</th></tr></thead>
+  <tbody>
+    <tr><td><a href="ja/" hreflang="ja" lang="ja">ja/</a></td><td>Baseline: the article localized into Japanese in advance</td></tr>
+    <tr><td><a href="en/" hreflang="en">en/</a></td><td>The English source page that readers machine-translate</td></tr>
+    <tr><td><a href="en/translate-no.html">en/translate-no.html</a></td><td>The same page with code samples marked <code>translate="no"</code></td></tr>
+    <tr><td><a href="lang-test/en-no-lang.html">lang-test/en-no-lang.html</a></td><td>English content without a <code>lang</code> attribute</td></tr>
+    <tr><td><a href="lang-test/ja-no-lang.html">lang-test/ja-no-lang.html</a></td><td>Japanese content without a <code>lang</code> attribute</td></tr>
+    <tr><td><a href="lang-test/ja-declared-en.html">lang-test/ja-declared-en.html</a></td><td>Japanese content declared as <code>lang="en"</code></td></tr>
+    <tr><td><a href="translator-api/">translator-api/</a></td><td>On-device translation with the Translator API</td></tr>
+  </tbody>
+</table>
+</main>
+</body>
+</html>
