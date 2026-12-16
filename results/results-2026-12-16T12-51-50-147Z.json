@@ -1,0 +1,605 @@
+{
+  "date": "2026-12-16T12:52:35.483Z",
+  "runs": 2,
+  "views": 2,
+  "results": [
+    {
+      "scenario": "Pre-localized page (ja), public host",
+      "run": 1,
+      "view": 1,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 4,
+          "sent": 0,
+          "received": 8520
+        },
+        "background": {
+          "requests": 4,
+          "sent": 2205,
+          "received": 1280
+        }
+      },
+      "translationRequests": []
+    },
+    {
+      "scenario": "Pre-localized page (ja), public host",
+      "run": 1,
+      "view": 2,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 2562
+        }
+      },
+      "translationRequests": []
+    },
+    {
+      "scenario": "Pre-localized page (ja), public host",
+      "run": 2,
+      "view": 1,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 4,
+          "sent": 0,
+          "received": 8520
+        },
+        "background": {
+          "requests": 4,
+          "sent": 2205,
+          "received": 1279
+        }
+      },
+      "translationRequests": []
+    },
+    {
+      "scenario": "Pre-localized page (ja), public host",
+      "run": 2,
+      "view": 2,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 2562
+        }
+      },
+      "translationRequests": []
+    },
+    {
+      "scenario": "Translation proxy (translate.goog, en → ja)",
+      "run": 1,
+      "view": 1,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "translation proxy": {
+          "requests": 2,
+          "sent": 0,
+          "received": 6348
+        },
+        "background": {
+          "requests": 13,
+          "sent": 2604,
+          "received": 207010
+        },
+        "site": {
+          "requests": 2,
+          "sent": 0,
+          "received": 704
+        },
+        "translation": {
+          "requests": 20,
+          "sent": 3237,
+          "received": 532582
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "GET",
+          "url": "https://watilde-github-io.translate.goog/wsg-translation-cost-demo/en/",
+          "sent": 0,
+          "received": 3758
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/rs=AN8SPfq2gezMFG1xz2q",
+          "sent": 0,
+          "received": 26869
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/exm=corsproxy/ed=1/rs=",
+          "sent": 0,
+          "received": 37460
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/exm=corsproxy,phishing",
+          "sent": 0,
+          "received": 9248
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.jbBVqqVyQY0.L.B1.O/am=AgAAAAM/d=0/rs=AN8SPfqOxr8lGxx-s",
+          "sent": 0,
+          "received": 3928
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.googleapis.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/ed=1/rs=AN8SP",
+          "sent": 0,
+          "received": 113720
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/websitetranslationui",
+          "sent": 0,
+          "received": 95595
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.pn",
+          "sent": 0,
+          "received": 684
+        },
+        {
+          "method": "OPTIONS",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 3237,
+          "received": 1997
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 68738
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.pn",
+          "sent": 0,
+          "received": 684
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-32dp/logo_translate_2026_color_1x_web_32dp.pn",
+          "sent": 0,
+          "received": 948
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 96594
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 62792
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 10352
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 165
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 1113
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 1695
+        },
+        {
+          "method": "GET",
+          "url": "https://watilde-github-io.translate.goog/favicon.ico",
+          "sent": 0,
+          "received": 2590
+        }
+      ]
+    },
+    {
+      "scenario": "Translation proxy (translate.goog, en → ja)",
+      "run": 1,
+      "view": 2,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "translation proxy": {
+          "requests": 2,
+          "sent": 0,
+          "received": 6348
+        },
+        "translation": {
+          "requests": 11,
+          "sent": 8468,
+          "received": 175926
+        },
+        "background": {
+          "requests": 1,
+          "sent": 399,
+          "received": 131
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "GET",
+          "url": "https://watilde-github-io.translate.goog/wsg-translation-cost-demo/en/",
+          "sent": 0,
+          "received": 3758
+        },
+        {
+          "method": "POST",
+          "url": "https://translate.googleapis.com/element/log",
+          "sent": 1994,
+          "received": 131
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/websitetranslationui",
+          "sent": 0,
+          "received": 95575
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 3237,
+          "received": 1997
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 3237,
+          "received": 1997
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "GET",
+          "url": "https://watilde-github-io.translate.goog/favicon.ico",
+          "sent": 0,
+          "received": 2590
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 1695
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 10352
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 812
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 62254
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 1113
+        }
+      ]
+    },
+    {
+      "scenario": "Translation proxy (translate.goog, en → ja)",
+      "run": 2,
+      "view": 1,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "translation proxy": {
+          "requests": 2,
+          "sent": 0,
+          "received": 6348
+        },
+        "background": {
+          "requests": 13,
+          "sent": 3282,
+          "received": 206972
+        },
+        "site": {
+          "requests": 2,
+          "sent": 0,
+          "received": 704
+        },
+        "translation": {
+          "requests": 20,
+          "sent": 3237,
+          "received": 532568
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "GET",
+          "url": "https://watilde-github-io.translate.goog/wsg-translation-cost-demo/en/",
+          "sent": 0,
+          "received": 3758
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/rs=AN8SPfq2gezMFG1xz2q",
+          "sent": 0,
+          "received": 26869
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/exm=corsproxy/ed=1/rs=",
+          "sent": 0,
+          "received": 37460
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/exm=corsproxy,phishing",
+          "sent": 0,
+          "received": 9248
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/websitetranslationui",
+          "sent": 0,
+          "received": 95581
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.jbBVqqVyQY0.L.B1.O/am=AgAAAAM/d=0/rs=AN8SPfqOxr8lGxx-s",
+          "sent": 0,
+          "received": 3928
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.googleapis.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/ed=1/rs=AN8SP",
+          "sent": 0,
+          "received": 113720
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.pn",
+          "sent": 0,
+          "received": 684
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 68738
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.pn",
+          "sent": 0,
+          "received": 684
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-32dp/logo_translate_2026_color_1x_web_32dp.pn",
+          "sent": 0,
+          "received": 948
+        },
+        {
+          "method": "OPTIONS",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 3237,
+          "received": 1997
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 96594
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 62792
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 10352
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 165
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 1113
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 1695
+        },
+        {
+          "method": "GET",
+          "url": "https://watilde-github-io.translate.goog/favicon.ico",
+          "sent": 0,
+          "received": 2590
+        }
+      ]
+    },
+    {
+      "scenario": "Translation proxy (translate.goog, en → ja)",
+      "run": 2,
+      "view": 2,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "translation proxy": {
+          "requests": 2,
+          "sent": 0,
+          "received": 6348
+        },
+        "translation": {
+          "requests": 10,
+          "sent": 5230,
+          "received": 174034
+        },
+        "background": {
+          "requests": 1,
+          "sent": 397,
+          "received": 131
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "GET",
+          "url": "https://watilde-github-io.translate.goog/wsg-translation-cost-demo/en/",
+          "sent": 0,
+          "received": 3758
+        },
+        {
+          "method": "POST",
+          "url": "https://translate.googleapis.com/element/log",
+          "sent": 1993,
+          "received": 131
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/websitetranslationui",
+          "sent": 0,
+          "received": 95680
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 3237,
+          "received": 1997
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "GET",
+          "url": "https://watilde-github-io.translate.goog/favicon.ico",
+          "sent": 0,
+          "received": 2590
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 1695
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 10352
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 812
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 62254
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/mss/boq-translate/_/js/k=boq-translate.TranslateWebserverWebsiteTranslationUi.ja.ohPOhpkxjJA.2",
+          "sent": 0,
+          "received": 1113
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,8 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "setup": "npx @puppeteer/browsers install chrome@stable --path ./.browsers",
-    "measure": "node scripts/measure.mjs"
+    "measure": "node scripts/measure.mjs",
+    "report": "node scripts/report.mjs"
   },
   "devDependencies": {
     "@puppeteer/browsers": "^3.3.3",

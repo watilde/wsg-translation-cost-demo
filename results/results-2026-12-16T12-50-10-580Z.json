@@ -1,0 +1,811 @@
+{
+  "date": "2026-12-16T12:51:41.471Z",
+  "runs": 2,
+  "views": 3,
+  "results": [
+    {
+      "scenario": "Pre-localized page (ja)",
+      "run": 1,
+      "view": 1,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 4,
+          "sent": 0,
+          "received": 3298
+        },
+        "background": {
+          "requests": 4,
+          "sent": 2205,
+          "received": 1279
+        }
+      },
+      "translationRequests": []
+    },
+    {
+      "scenario": "Pre-localized page (ja)",
+      "run": 1,
+      "view": 2,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 2593
+        }
+      },
+      "translationRequests": []
+    },
+    {
+      "scenario": "Pre-localized page (ja)",
+      "run": 1,
+      "view": 3,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 2593
+        }
+      },
+      "translationRequests": []
+    },
+    {
+      "scenario": "Pre-localized page (ja)",
+      "run": 2,
+      "view": 1,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 4,
+          "sent": 0,
+          "received": 3298
+        },
+        "background": {
+          "requests": 4,
+          "sent": 2205,
+          "received": 1280
+        }
+      },
+      "translationRequests": []
+    },
+    {
+      "scenario": "Pre-localized page (ja)",
+      "run": 2,
+      "view": 2,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 2593
+        }
+      },
+      "translationRequests": []
+    },
+    {
+      "scenario": "Pre-localized page (ja)",
+      "run": 2,
+      "view": 3,
+      "translated": false,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 2593
+        }
+      },
+      "translationRequests": []
+    },
+    {
+      "scenario": "Chrome built-in translation (en → ja)",
+      "run": 1,
+      "view": 1,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 4,
+          "sent": 0,
+          "received": 2718
+        },
+        "translation": {
+          "requests": 8,
+          "sent": 3013,
+          "received": 121584
+        },
+        "background": {
+          "requests": 5,
+          "sent": 2205,
+          "received": 1343
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "GET",
+          "url": "https://translate.googleapis.com/translate_a/element.js",
+          "sent": 0,
+          "received": 1246
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.jbBVqqVyQY0.L.B1.O/am=AgAAAAM/d=0/rs=AN8SPfqOxr8lGxx-s",
+          "sent": 0,
+          "received": 3928
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.googleapis.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/ed=1/rs=AN8SP",
+          "sent": 0,
+          "received": 113720
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.pn",
+          "sent": 0,
+          "received": 684
+        },
+        {
+          "method": "OPTIONS",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2783,
+          "received": 1778
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation (en → ja)",
+      "run": 1,
+      "view": 2,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 2013
+        },
+        "translation": {
+          "requests": 5,
+          "sent": 5021,
+          "received": 2341
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "POST",
+          "url": "https://translate.googleapis.com/element/log",
+          "sent": 1968,
+          "received": 131
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2191,
+          "received": 1471
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 632,
+          "received": 511
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation (en → ja)",
+      "run": 1,
+      "view": 3,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 2013
+        },
+        "translation": {
+          "requests": 5,
+          "sent": 5008,
+          "received": 2342
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "POST",
+          "url": "https://translate.googleapis.com/element/log",
+          "sent": 1955,
+          "received": 131
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2191,
+          "received": 1472
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 632,
+          "received": 511
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation (en → ja)",
+      "run": 2,
+      "view": 1,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 4,
+          "sent": 0,
+          "received": 2718
+        },
+        "translation": {
+          "requests": 8,
+          "sent": 3013,
+          "received": 121584
+        },
+        "background": {
+          "requests": 5,
+          "sent": 2205,
+          "received": 1344
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "GET",
+          "url": "https://translate.googleapis.com/translate_a/element.js",
+          "sent": 0,
+          "received": 1246
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.jbBVqqVyQY0.L.B1.O/am=AgAAAAM/d=0/rs=AN8SPfqOxr8lGxx-s",
+          "sent": 0,
+          "received": 3928
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.googleapis.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/ed=1/rs=AN8SP",
+          "sent": 0,
+          "received": 113720
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.pn",
+          "sent": 0,
+          "received": 684
+        },
+        {
+          "method": "OPTIONS",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2783,
+          "received": 1778
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation (en → ja)",
+      "run": 2,
+      "view": 2,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 2013
+        },
+        "translation": {
+          "requests": 5,
+          "sent": 5026,
+          "received": 2346
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "POST",
+          "url": "https://translate.googleapis.com/element/log",
+          "sent": 1973,
+          "received": 131
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2191,
+          "received": 1472
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 632,
+          "received": 515
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation (en → ja)",
+      "run": 2,
+      "view": 3,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 2013
+        },
+        "translation": {
+          "requests": 5,
+          "sent": 5008,
+          "received": 2346
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "POST",
+          "url": "https://translate.googleapis.com/element/log",
+          "sent": 1955,
+          "received": 131
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2191,
+          "received": 1472
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 632,
+          "received": 515
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation, code marked translate=\"no\"",
+      "run": 1,
+      "view": 1,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 4,
+          "sent": 0,
+          "received": 2703
+        },
+        "translation": {
+          "requests": 8,
+          "sent": 3013,
+          "received": 121584
+        },
+        "background": {
+          "requests": 5,
+          "sent": 2205,
+          "received": 1343
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "GET",
+          "url": "https://translate.googleapis.com/translate_a/element.js",
+          "sent": 0,
+          "received": 1246
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.jbBVqqVyQY0.L.B1.O/am=AgAAAAM/d=0/rs=AN8SPfqOxr8lGxx-s",
+          "sent": 0,
+          "received": 3928
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.googleapis.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/ed=1/rs=AN8SP",
+          "sent": 0,
+          "received": 113720
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.pn",
+          "sent": 0,
+          "received": 684
+        },
+        {
+          "method": "OPTIONS",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2783,
+          "received": 1778
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation, code marked translate=\"no\"",
+      "run": 1,
+      "view": 2,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 1998
+        },
+        "translation": {
+          "requests": 5,
+          "sent": 5026,
+          "received": 2346
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "POST",
+          "url": "https://translate.googleapis.com/element/log",
+          "sent": 1973,
+          "received": 131
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2191,
+          "received": 1472
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 632,
+          "received": 515
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation, code marked translate=\"no\"",
+      "run": 1,
+      "view": 3,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 1998
+        },
+        "translation": {
+          "requests": 5,
+          "sent": 5008,
+          "received": 2346
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "POST",
+          "url": "https://translate.googleapis.com/element/log",
+          "sent": 1955,
+          "received": 131
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2191,
+          "received": 1472
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 632,
+          "received": 515
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation, code marked translate=\"no\"",
+      "run": 2,
+      "view": 1,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 4,
+          "sent": 0,
+          "received": 2703
+        },
+        "translation": {
+          "requests": 8,
+          "sent": 3013,
+          "received": 121584
+        },
+        "background": {
+          "requests": 5,
+          "sent": 2205,
+          "received": 1344
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "GET",
+          "url": "https://translate.googleapis.com/translate_a/element.js",
+          "sent": 0,
+          "received": 1246
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/_/translate_http/_/ss/k=translate_http.tr.jbBVqqVyQY0.L.B1.O/am=AgAAAAM/d=0/rs=AN8SPfqOxr8lGxx-s",
+          "sent": 0,
+          "received": 3928
+        },
+        {
+          "method": "GET",
+          "url": "https://translate.googleapis.com/_/translate_http/_/js/k=translate_http.tr.ja.-LmOlR9KsVA.O/am=AgAAAAM/d=1/ed=1/rs=AN8SP",
+          "sent": 0,
+          "received": 113720
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "GET",
+          "url": "https://www.gstatic.com/images/branding/productlogos/translate_2026/v1/web-24dp/logo_translate_2026_color_1x_web_24dp.pn",
+          "sent": 0,
+          "received": 684
+        },
+        {
+          "method": "OPTIONS",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2783,
+          "received": 1778
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation, code marked translate=\"no\"",
+      "run": 2,
+      "view": 2,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 1998
+        },
+        "translation": {
+          "requests": 5,
+          "sent": 5026,
+          "received": 2346
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "POST",
+          "url": "https://translate.googleapis.com/element/log",
+          "sent": 1973,
+          "received": 131
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2191,
+          "received": 1472
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 632,
+          "received": 515
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    },
+    {
+      "scenario": "Chrome built-in translation, code marked translate=\"no\"",
+      "run": 2,
+      "view": 3,
+      "translated": true,
+      "japaneseHeading": true,
+      "byCategory": {
+        "site": {
+          "requests": 1,
+          "sent": 0,
+          "received": 1998
+        },
+        "translation": {
+          "requests": 5,
+          "sent": 5008,
+          "received": 2346
+        }
+      },
+      "translationRequests": [
+        {
+          "method": "POST",
+          "url": "https://translate.googleapis.com/element/log",
+          "sent": 1955,
+          "received": 131
+        },
+        {
+          "method": "GET",
+          "url": "http://translate.google.com/gen204",
+          "sent": 0,
+          "received": 0
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 2191,
+          "received": 1472
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 632,
+          "received": 515
+        },
+        {
+          "method": "POST",
+          "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+          "sent": 230,
+          "received": 228
+        }
+      ]
+    }
+  ]
+}
