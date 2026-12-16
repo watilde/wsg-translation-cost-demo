@@ -4,6 +4,8 @@ When a language that many readers need is missing, each reader machine-translate
 
 This is a personal experiment and is not affiliated with the W3C or the Sustainable Web Interest Group.
 
+AI was used to help write the measurement scripts, the demo article and translation, and this README.
+
 ## Results
 
 One article, English → Japanese, Chrome. Transfer per later page view (median of 2–3 runs):
